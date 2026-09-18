@@ -84,8 +84,8 @@ gestión de conexiones y no otro factor (código de negocio, hardware, red).
 
 | Escenario         | VUs        | p95      | Errores | SLOs        |
 |--------------------|-----------|----------|---------|-------------|
-| Baseline           | 20        | 2.84 ms  | 0%      | ✅ todos    |
-| Carga              | 200       | 17.58 ms | 0.002%  | ✅ todos    |
-| Estrés             | 600       | 53.52 ms | 0.001%  | ✅ todos    |
-| Spike sin pool     | 50→300    | 25.2 ms  | 39.7%   | ❌ errores  |
-| Spike con pool     | 50→300    | 16.4 ms  | 0%      | ✅ todos    |
+| Baseline           | 20        | 2.84 ms  | 0%      |  todos    |
+| Carga              | 200       | 17.58 ms | 0.002%  |  todos    |
+| Estrés             | 600       | 53.52 ms | 0.001%  |  todos    |
+| Spike sin pool     | 50→300    | 25.2 ms  | 39.7%   |  errores  |
+| Spike con pool     | 50→300    | 16.4 ms  | 0%      |  todos    |
