@@ -4,10 +4,10 @@
 
 | Escenario | VUs       | Throughput   | p95      | p90      | Máx      | Errores | Total peticiones | SLO |
 |-----------|-----------|--------------|----------|----------|----------|---------|-------------------|-----|
-| Baseline  | 20        | 13,242 req/s | 2.84 ms  | —        | —        | 0%      | 3,972,549         | ✅ cumple todos |
-| Carga     | 0→200     | 14,974 req/s | 17.58 ms | 13.57 ms | 861 ms   | 0.002% (222) | 12,578,320   | ✅ cumple todos |
-| Estrés    | 200→600   | 13,120 req/s | 53.52 ms | 40.92 ms | 872 ms   | 0.001% (76)  | —            | ✅ cumple todos |
-| Spike     | 50→300    | 2,835 req/s  | 25.2 ms  | —        | —        | **39.7% (270,054 de 680,453)** | 680,453 | ❌ **falla error rate** |
+| Baseline  | 20        | 13,242 req/s | 2.84 ms  | —        | —        | 0%      | 3,972,549         |  cumple todos |
+| Carga     | 0→200     | 14,974 req/s | 17.58 ms | 13.57 ms | 861 ms   | 0.002% (222) | 12,578,320   |  cumple todos |
+| Estrés    | 200→600   | 13,120 req/s | 53.52 ms | 40.92 ms | 872 ms   | 0.001% (76)  | —            |  cumple todos |
+| Spike     | 50→300    | 2,835 req/s  | 25.2 ms  | —        | —        | **39.7% (270,054 de 680,453)** | 680,453 |  **falla error rate** |
 
 ## Lectura de cada escenario
 
