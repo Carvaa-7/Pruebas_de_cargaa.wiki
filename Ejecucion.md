@@ -42,3 +42,25 @@ registrados en H2 contaminaran la métrica de error con respuestas
 ## Paso 3 — Resultados
 
 Cada corrida escribe su resumen en:
+
+perf/results/summary-<escenario>.json
+
+
+Estos archivos JSON (no los volcados detallados con `-o json=`, que generan
+cientos de MB por corrida) son los que se versionaron en el repositorio y los
+que respaldan el análisis de la sección [Resultados](Resultados).
+
+## Corrida adicional: validación del fix (HikariCP)
+
+Tras detectar el defecto PERF-01 en el escenario spike (ver
+[Resultados](Resultados)), se agregó un pool de conexiones HikariCP al
+servicio y se repitió **exactamente el mismo escenario spike**, sin cambiar
+ningún parámetro de k6, para aislar el efecto del cambio:
+
+```bash
+k6 run --env BASE_URL=http://localhost:8080 --env SCENARIO=spike perf/scripts/register_person_k6.js
+```
+
+Comparar el resultado de esta corrida contra la corrida original de spike es
+lo que permite afirmar, con evidencia y no solo con intuición, que el pool de
+conexiones fue la causa raíz y no una coincidencia.
